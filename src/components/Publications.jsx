@@ -31,9 +31,16 @@ export default function Publications() {
               </a>
             </h2>
             <p className="publication-venue">
-              <em>
-                Under review at CHI ’27
-              </em>
+              <em>Under review at CHI ’27</em>{" "}
+              <a
+                href="https://arxiv.org/abs/2607.06778"
+                className="publication-resource-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Read the Head, Gaze, or Finger? paper"
+              >
+                [paper]
+              </a>
             </p>
             <p className="publication-authors">
               Ruijia Chen, <strong>Tianyi Zhang</strong>, Sanbrita Mondal, Yukang
@@ -53,8 +60,15 @@ export default function Publications() {
           </figure>
           <div className="publication-details">
             <h2 id="scoresight-title" className="publication-title">
-              Demonstration of ScoreSight: Real-time Piano Music Reading Support
-              for People with Decreased Central Vision
+              <a
+                href="https://dl.acm.org/doi/10.1145/3830397.3842491"
+                className="publication-title-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Demonstration of ScoreSight: Real-time Piano Music Reading Support
+                for People with Decreased Central Vision
+              </a>
             </h2>
             <p className="publication-venue">
               <strong className="publication-venue-status">To appear at UIST ’26 Adjunct</strong>{" "}
@@ -66,6 +80,15 @@ export default function Publications() {
                 aria-label="View ScoreSight demo"
               >
                 [demo]
+              </a>{" "}
+              <a
+                href="https://dl.acm.org/doi/10.1145/3830397.3842491"
+                className="publication-resource-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Read the ScoreSight paper"
+              >
+                [paper]
               </a>
             </p>
             <p className="publication-authors">
