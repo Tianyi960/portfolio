@@ -69,7 +69,7 @@ const socialLinks = [
   },
   { href: "https://github.com/Tianyi960", label: "Github", icon: GithubIcon },
   {
-    href: "https://drive.google.com/file/d/1p22rffXosg9TWAhEx4QbTbSaw_h6_Uat/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/1S1TsVmBGAJac3PNHFbOsPSC9T8Dt1pvd/view?usp=sharing",
     label: "Resume",
     icon: ResumeIcon,
   },
@@ -91,11 +91,6 @@ export default function Home() {
             <h1 className="display-4 fw-bold mb-3">Tianyi Zhang</h1>
             <p className="mb-3 home-hero__intro">
               I’m a senior at UW–Madison pursuing honors in both <span className="home-hero__intro-highlight">Computer Science</span> and <span className="home-hero__intro-highlight">Mathematics</span>, along with a certificate in <span className="home-hero__intro-highlight">Game Design</span>. My research interests include <span className="home-hero__intro-highlight">Human–AI Interaction</span> and <span className="home-hero__intro-highlight">Accessibility</span>.
-            </p>
-            <p className="mb-4 home-hero__intro">
-              <strong className="home-hero__opportunities">
-                I’m seeking PhD opportunities for Fall 2027 and am open to research and industry internships.
-              </strong>
             </p>
 
             <div className="home-hero__social-links d-flex flex-wrap align-items-center gap-4">
